@@ -6,7 +6,7 @@ address: "51 - 53 Merchant Street. Bristol. BS1 3EE"
 time: "10:00 - 21:00"
 reg_start: 2026-12-01
 reg_end: 2027-01-22
-signup_url: "https://docs.google.com/forms/d/e/1FAIpQLSevwLYyfWjx4npKXofYihEdXeFrp8MljYeTghkpV3zNYELVsw/viewform"
+signup_url: "[https://docs.google.com/forms/d/e/1FAIpQLSevwLYyfWjx4npKXofYihEdXeFrp8MljYeTghkpV3zNYELVsw/viewform](https://docs.google.com/forms/d/e/1FAIpQLSfjrUZebPdsfwmyWa-u7f0UYHMOqE1AnkkaB1iExC1lMUZoHA/viewform?usp=dialog)"
 layout: tournament
 ---
 
